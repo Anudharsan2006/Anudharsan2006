@@ -27,7 +27,11 @@
 - Reach me
 <br />  [<img width="48" height="48" src="https://img.icons8.com/color/48/gmail--v1.png" alt="gmail--v1"/>](mailto:anudharsan180@gmail.com) <br/>
 
-
+<p align="center">
+  <a href="https://github.com/Anudharsan2006/Anudharsan2006/raw/main/ANUDHARSAN%20R%20R%20CV.pdf">
+    <img src="https://img.shields.io/badge/📄%20Download%20Resume-PDF-red?style=for-the-badge">
+  </a>
+</p>
 
 ### I code in
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/c-programming.png" /><img height="50" width="50" src="https://img.icons8.com/color/48/000000/c-programming.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png" /><img height="50" width="50" src="https://img.icons8.com/color/48/000000/python.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/fluent/48/000000/arduino.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/html-5.png" /> 
